@@ -1,16 +1,15 @@
-# React + Vite
+A simple to-do list app built with React and Tailwind CSS. Tasks are saved in localStorage so they stay even after refreshing the page.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🌱 Built this little to-do app while learning React. It’s simple, but it helped me understand state, effects, and how things actually work.
 
-Currently, two official plugins are available:
+🧠 I made this project while learning React and figuring things out step by step. It’s a basic to-do app with localStorage so tasks don’t disappear on refresh.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🙂 Friendly & relatable Just a small to-do app I built while learning React. It lets you add and delete tasks and keeps them saved using localStorage.
 
-## React Compiler
+✍️ This is a simple React to-do app I built as part of my learning journey. It helped me understand hooks, state updates, and persistence.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🛠️ Real developer energy
 
-## Expanding the ESLint configuration
+I built this while learning React fundamentals. Nothing fancy, but it helped me understand how state, effects, and localStorage work together.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Thankyou for stopping by~~
